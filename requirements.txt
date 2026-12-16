@@ -1,4 +1,4 @@
-google-adk
+google-adk==1.31.1
 litellm
 pydantic
 pydantic-settings

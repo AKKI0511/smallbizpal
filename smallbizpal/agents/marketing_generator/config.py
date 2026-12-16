@@ -20,7 +20,7 @@ from pydantic import BaseModel, Field
 
 # Agent Basic Settings
 AGENT_NAME = "MarketingGenerator"
-MODEL_NAME = "gemini-2.5-flash"
+MODEL_NAME = "gemini-3.1-flash-lite"
 DESCRIPTION = "A powerful agent that analyzes your business and generates production-ready marketing content."
 
 # Orchestration Agents Configuration
@@ -198,7 +198,7 @@ class ContentCreationOutput(BaseModel):
 # Content Creation Agent Configuration
 CONTENT_CREATION_AGENT_CONFIG = {
     "name": "ContentCreationAgent",
-    "model": "gemini-2.5-flash",
+    "model": "gemini-3.1-flash-lite",
     "description": "Generates a single piece of high-quality, production-ready "
     "marketing content based on a specific, fact-based task.",
     "instruction": """

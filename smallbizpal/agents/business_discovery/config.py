@@ -17,7 +17,7 @@
 
 # Agent Basic Settings
 AGENT_NAME = "BusinessDiscoveryAgent"
-MODEL_NAME = "gemini-2.5-flash"
+MODEL_NAME = "gemini-3.1-flash-lite"
 DESCRIPTION = "Conducts interactive business profiling and market analysis"
 
 # Agent Instructions/System Prompt
